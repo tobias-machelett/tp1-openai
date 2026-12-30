@@ -22,7 +22,7 @@ body {
 img {
     display: block;
     max-width: 100%;
-}
+ }
 
 button, .btn, .header__nav > span, .banner, .header > img, .footer__social img {
     cursor: pointer;
